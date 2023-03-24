@@ -30,7 +30,7 @@ The Oracle 1Z0-1077-22 Exam is a 120-minute exam consisting of 60 multiple-choic
 
 * **Join a study group:** Joining a study group can help you stay motivated and learn from others. You can share study resources, ask questions, and get feedback from other members.
 
-**### Oracle 1Z0-1077-22 Exam Resources**
+### **Oracle 1Z0-1077-22 Exam Resources**
 
 * **[Oracle Certification Exam Prep](https://www.examout.co/Oracle.html):** Oracle provides a range of resources to help you prepare for the exam, including exam guides, practice exams, and training courses.
 
@@ -40,6 +40,6 @@ The Oracle 1Z0-1077-22 Exam is a 120-minute exam consisting of 60 multiple-choic
 
 * **Online Forums:** Online forums like Oracle Community can help you connect with other professionals and learn from their experiences. You can ask questions, share your knowledge, and get advice from experts.
 
-**### Conclusion**
+### **Conclusion**
 
 The Oracle Order Management Cloud Order to Cash 2022 Implementation Professional Exam is a challenging certification that requires dedication and hard work. But with the right resources and preparation, you can become a certified Order Management Cloud professional. Use the tips and resources provided in this article to prepare for the exam and increase your chances of success.
